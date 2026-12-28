@@ -14,7 +14,7 @@ This port was made with the help of my friend and ChatGPT Astra 6.3.
 2. Copy the file to your Nintendo DS SD card / flashcart, or open it directly in an emulator like **melonDS** or **DeSmuME**.
 3. Launch the game and enjoy!
 
-## Controls (Nintendo DS Lite)
+## Controls (Nintendo DS)
 * **D-Pad:** Move on foot / Steer vehicle
 * **A:** Run / Accelerate
 * **B:** Brake and reverse
